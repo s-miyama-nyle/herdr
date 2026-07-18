@@ -96,6 +96,17 @@ pub(crate) struct MastracodeUninstallResult {
 }
 
 #[derive(Debug)]
+pub(crate) struct KiroInstallPaths {
+    pub hook_path: PathBuf,
+}
+
+#[derive(Debug)]
+pub(crate) struct KiroUninstallResult {
+    pub hook_path: PathBuf,
+    pub removed_hook_file: bool,
+}
+
+#[derive(Debug)]
 pub(crate) struct QodercliUninstallResult {
     pub hook_path: PathBuf,
     pub settings_path: PathBuf,
